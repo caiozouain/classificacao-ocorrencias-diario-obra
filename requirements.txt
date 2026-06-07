@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+nltk
+Unidecode
+joblib
+jupyter
+nbconvert
